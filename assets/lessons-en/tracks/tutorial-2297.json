@@ -1,0 +1,433 @@
+{
+  "tutorial": {
+    "id": 2297,
+    "version": 2,
+    "type": "practiceOptional",
+    "isNew": false,
+    "codeLanguage": "sql",
+    "title": "SQL Filters 2",
+    "descriptionContent": "SQL Filters 2",
+    "shortDescriptionContent": "",
+    "showInTrack": true,
+    "iconBanner": null,
+    "chapters": [
+      {
+        "id": 12498,
+        "title": "Using AND",
+        "type": "practiceLevel3",
+        "lessons": [
+          {
+            "title": "Fruit tree producer",
+            "id": 112938,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Make a list of all the apple trees that have been planted last year, that is, all the apple trees that are 1 year old.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM trees\nWHERE name = 'Apple'\nAND",
+                  "solvedContent": "SELECT *\nFROM trees\nWHERE name = 'Apple'\nAND age = 1;"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"trees\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"10\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Kiwi\"},{\"CellType\":\"Data\",\"Content\":\"5\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Kiwi\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Older trees",
+            "id": 112940,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Find all the apple trees that are 2 years and older. Don't forget to use the `>=` operator.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM trees\nWHERE \nAND",
+                  "solvedContent": "SELECT *\nFROM trees\nWHERE name = 'Apple'\nAND age >= 2;"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"trees\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"10\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Kiwi\"},{\"CellType\":\"Data\",\"Content\":\"5\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Kiwi\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"10\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Organizing wardrobe",
+            "id": 112941,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "You decide to use SQL to organize your clothes by seasons and throw away any old clothes. Find spring clothes that are from the last year (1 year old).",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM wardrobe\nWHERE ",
+                  "solvedContent": "SELECT *\nFROM wardrobe\nWHERE season = 'Spring'\nAND age = 1 "
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"wardrobe\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"season\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Scarf\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Jacket\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Shoes\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Slippers\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Jeans\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"6\"},{\"CellType\":\"Data\",\"Content\":\"Shirt\"},{\"CellType\":\"Data\",\"Content\":\"Autumn\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"season\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Scarf\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Jeans\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Organizing more wardrobe",
+            "id": 112944,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Look for summer clothes that are between one and two years old.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM wardrobe\nWHERE ",
+                  "solvedContent": "SELECT *\nFROM wardrobe\nWHERE season = 'Summer'\nAND age BETWEEN 1 AND 2; "
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"wardrobe\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"season\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Scarf\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Jacket\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Shoes\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Slippers\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Jeans\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"6\"},{\"CellType\":\"Data\",\"Content\":\"Shirt\"},{\"CellType\":\"Data\",\"Content\":\"Autumn\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"season\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Shoes\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Slippers\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Popular videos",
+            "id": 112946,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Look for any funny videos that contain cats which are between 2 and 4 years old.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM funnyvids\nWHERE description LIKE \nAND ",
+                  "solvedContent": "SELECT *\nFROM funnyvids\nWHERE description LIKE '%cat%'\nAND age BETWEEN 2 AND 4"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"funnyvids\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"length\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Funny dogs\"},{\"CellType\":\"Data\",\"Content\":\"600\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats\"},{\"CellType\":\"Data\",\"Content\":\"1200\"},{\"CellType\":\"Data\",\"Content\":\"4\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats and dogs\"},{\"CellType\":\"Data\",\"Content\":\"720\"},{\"CellType\":\"Data\",\"Content\":\"3\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Funny birds\"},{\"CellType\":\"Data\",\"Content\":\"780\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Funny pets\"},{\"CellType\":\"Data\",\"Content\":\"840\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"length\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats\"},{\"CellType\":\"Data\",\"Content\":\"1200\"},{\"CellType\":\"Data\",\"Content\":\"4\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats and dogs\"},{\"CellType\":\"Data\",\"Content\":\"720\"},{\"CellType\":\"Data\",\"Content\":\"3\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Including the dog videos",
+            "id": 112947,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Look for any funny videos that contain cats and dogs which are between 1 and 4 years old.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM funnyvids\nWHERE description LIKE \n",
+                  "solvedContent": "SELECT *\nFROM funnyvids\nWHERE description LIKE '%cat%'\nAND description LIKE '%dog%'\nAND age BETWEEN 1 AND 4"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"funnyvids\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"length\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Funny dogs\"},{\"CellType\":\"Data\",\"Content\":\"600\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats\"},{\"CellType\":\"Data\",\"Content\":\"1200\"},{\"CellType\":\"Data\",\"Content\":\"4\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats and dogs\"},{\"CellType\":\"Data\",\"Content\":\"720\"},{\"CellType\":\"Data\",\"Content\":\"3\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Funny birds\"},{\"CellType\":\"Data\",\"Content\":\"780\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Funny pets\"},{\"CellType\":\"Data\",\"Content\":\"840\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"length\"},{\"CellType\":\"Header\",\"Content\":\"age\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Funny cats and dogs\"},{\"CellType\":\"Data\",\"Content\":\"720\"},{\"CellType\":\"Data\",\"Content\":\"3\"}]}]}]}"
+            }
+          }
+        ]
+      },
+      {
+        "id": 12493,
+        "title": "Using OR",
+        "type": "practiceLevel3",
+        "lessons": [
+          {
+            "title": "Find employees",
+            "id": 112891,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Look for all the employees that have a `Maths` or `Physics` degree.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM employees\nWHERE degree = 'Physics'\n",
+                  "solvedContent": "SELECT *\nFROM employees\nWHERE degree = 'Physics'\nOR degree = 'Maths';"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"employees\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"department\"},{\"CellType\":\"Header\",\"Content\":\"degree\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Nick Forrest\"},{\"CellType\":\"Data\",\"Content\":\"Marketing\"},{\"CellType\":\"Data\",\"Content\":\"Physics\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Anna Wood\"},{\"CellType\":\"Data\",\"Content\":\"Sales\"},{\"CellType\":\"Data\",\"Content\":\"Maths\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Mark Twig\"},{\"CellType\":\"Data\",\"Content\":\"Legal\"},{\"CellType\":\"Data\",\"Content\":\"History\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Sara Shrub\"},{\"CellType\":\"Data\",\"Content\":\"HR\"},{\"CellType\":\"Data\",\"Content\":\"English\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"department\"},{\"CellType\":\"Header\",\"Content\":\"degree\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Nick Forrest\"},{\"CellType\":\"Data\",\"Content\":\"Marketing\"},{\"CellType\":\"Data\",\"Content\":\"Physics\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Anna Wood\"},{\"CellType\":\"Data\",\"Content\":\"Sales\"},{\"CellType\":\"Data\",\"Content\":\"Maths\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Renting a property",
+            "id": 112892,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Using the provided table, find real estate properties that are in Manhattan or Queens.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM apartments\nWHERE ",
+                  "solvedContent": "SELECT *\nFROM apartments\nWHERE location = 'Queens'\nOR location = 'Manhattan';"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"apartments\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"city\"},{\"CellType\":\"Header\",\"Content\":\"location\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A cheap apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"A nice apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Manhattan\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"An affordable apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"A nice apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Bronx\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"A very cheap apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Brooklyn\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"city\"},{\"CellType\":\"Header\",\"Content\":\"location\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A cheap apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"A nice apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Manhattan\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"An affordable apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Picking a perfect bike",
+            "id": 112894,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "You are browsing the web and you find a bicycle shop. The only criteria you have is to find a bike that is green or orange. Write the SQL code that will return just those results.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *",
+                  "solvedContent": "SELECT *\nFROM bikes\nWHERE color = 'Green'\nOR color = 'Orange'"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"bikes\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"price\"},{\"CellType\":\"Header\",\"Content\":\"color\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A perfect first bike\"},{\"CellType\":\"Data\",\"Content\":\"199\"},{\"CellType\":\"Data\",\"Content\":\"Green\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A cheap bike\"},{\"CellType\":\"Data\",\"Content\":\"99\"},{\"CellType\":\"Data\",\"Content\":\"Blue\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"On sale\"},{\"CellType\":\"Data\",\"Content\":\"79\"},{\"CellType\":\"Data\",\"Content\":\"Red\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"On sale\"},{\"CellType\":\"Data\",\"Content\":\"179\"},{\"CellType\":\"Data\",\"Content\":\"Orange\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Top of the range\"},{\"CellType\":\"Data\",\"Content\":\"299\"},{\"CellType\":\"Data\",\"Content\":\"Yellow\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"price\"},{\"CellType\":\"Header\",\"Content\":\"color\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A perfect first bike\"},{\"CellType\":\"Data\",\"Content\":\"199\"},{\"CellType\":\"Data\",\"Content\":\"Green\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"On sale\"},{\"CellType\":\"Data\",\"Content\":\"179\"},{\"CellType\":\"Data\",\"Content\":\"Orange\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Renting more properties",
+            "id": 112893,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Find apartments where the `city` is New York, and the `location` is Queens or Manhattan.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM apartments\nWHERE \nAND \nOR",
+                  "solvedContent": "SELECT *\nFROM apartments\nWHERE city = 'New York'\nAND location = 'Queens'\nOR location = 'Manhattan';"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"apartments\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"city\"},{\"CellType\":\"Header\",\"Content\":\"location\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A cheap apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"A nice apartment\"},{\"CellType\":\"Data\",\"Content\":\"Washington\"},{\"CellType\":\"Data\",\"Content\":\"Suburbs\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"An affordable apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"A nice apartment\"},{\"CellType\":\"Data\",\"Content\":\"Washington\"},{\"CellType\":\"Data\",\"Content\":\"Suburbs\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"A very cheap apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Brooklyn\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"city\"},{\"CellType\":\"Header\",\"Content\":\"location\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"A cheap apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"An affordable apartment\"},{\"CellType\":\"Data\",\"Content\":\"New York\"},{\"CellType\":\"Data\",\"Content\":\"Queens\"}]}]}]}"
+            }
+          },
+          {
+            "title": "What's the favorite show?",
+            "id": 112895,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "You work in a TV station and you're analyzing the shows that your audience voted for. Code the SQL so that you only get the shows that have either a 1-star or a 5-star rating. Order the results by the rating, highest first.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM shows\nWHERE ;",
+                  "solvedContent": "SELECT *\nFROM shows\nWHERE rating = '1'\nOR rating = '5'\nORDER by rating DESC;"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"shows\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"rating\"},{\"CellType\":\"Header\",\"Content\":\"votes\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Good morning\"},{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"1500\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"The daily laugh\"},{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"400\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"The news today\"},{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"600\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Evening overview\"},{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"156\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"In-depth weather\"},{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"789\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"rating\"},{\"CellType\":\"Header\",\"Content\":\"votes\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Good morning\"},{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"1500\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"In-depth weather\"},{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"789\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"The daily laugh\"},{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"400\"}]}]}]}"
+            }
+          },
+          {
+            "title": "The most voted show",
+            "id": 112897,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Code an SQL query that displays TV shows that have a rating of 3 or 4 stars. Order the results by the number of votes, from the most votes to the least.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM shows\n",
+                  "solvedContent": "SELECT *\nFROM shows\nWHERE rating = '3'\nOR rating = '4'\nORDER by votes DESC;"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"shows\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"rating\"},{\"CellType\":\"Header\",\"Content\":\"votes\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Good morning\"},{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"1500\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"The daily laugh\"},{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"400\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"The news today\"},{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"600\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Evening overview\"},{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"156\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"In-depth weather\"},{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"789\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"rating\"},{\"CellType\":\"Header\",\"Content\":\"votes\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"The news today\"},{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"600\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Evening overview\"},{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"156\"}]}]}]}"
+            }
+          }
+        ]
+      },
+      {
+        "id": 12419,
+        "title": "Using NOT",
+        "type": "practiceLevel3",
+        "lessons": [
+          {
+            "title": "Ice cream months",
+            "id": 112842,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "They say that we can eat ice cream only in months that don't have the letter `r` in their name. It's likely that these are in or around the summer months. Find those months that don't have the letter `r` in their name to try and confirm or debunk that statement.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM months\nWHERE ",
+                  "solvedContent": "SELECT *\nFROM months\nWHERE name NOT LIKE '%r%';"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"months\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"season\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"April\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"May\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"June\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"July\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"August\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"September\"},{\"CellType\":\"Data\",\"Content\":\"Autumn\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"October\"},{\"CellType\":\"Data\",\"Content\":\"Autumn\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"November\"},{\"CellType\":\"Data\",\"Content\":\"Autumn\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"December\"},{\"CellType\":\"Data\",\"Content\":\"Winter\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"January\"},{\"CellType\":\"Data\",\"Content\":\"Winter\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"February\"},{\"CellType\":\"Data\",\"Content\":\"Winter\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"season\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"May\"},{\"CellType\":\"Data\",\"Content\":\"Spring\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"June\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"July\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"August\"},{\"CellType\":\"Data\",\"Content\":\"Summer\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Is it a fruit?",
+            "id": 112843,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Use `NOT` to find all the plants that are fruits. Since we only have fruits and vegetables, find all the entries that are `NOT` a vegetable.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM plants\nWHERE kind ",
+                  "solvedContent": "SELECT *\nFROM plants\nWHERE kind NOT IN ('Vegetable') ;"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"plants\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"kind\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"Fruit\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Carrot\"},{\"CellType\":\"Data\",\"Content\":\"Vegetable\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Pear\"},{\"CellType\":\"Data\",\"Content\":\"Fruit\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Lemon\"},{\"CellType\":\"Data\",\"Content\":\"Fruit\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"kind\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Apple\"},{\"CellType\":\"Data\",\"Content\":\"Fruit\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Pear\"},{\"CellType\":\"Data\",\"Content\":\"Fruit\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Lemon\"},{\"CellType\":\"Data\",\"Content\":\"Fruit\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Who gets the medal?",
+            "id": 112844,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "Use `NOT` to find all of the swimmers who aren't in the top 3.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM swimmers\nWHERE finish ",
+                  "solvedContent": "SELECT *\nFROM swimmers\nWHERE finish NOT BETWEEN 1 AND 3 ;"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"swimmers\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"firstname\"},{\"CellType\":\"Header\",\"Content\":\"lastname\"},{\"CellType\":\"Header\",\"Content\":\"finish\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Max\"},{\"CellType\":\"Data\",\"Content\":\"Speed\"},{\"CellType\":\"Data\",\"Content\":\"1\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Moe\"},{\"CellType\":\"Data\",\"Content\":\"Slow\"},{\"CellType\":\"Data\",\"Content\":\"5\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Frank\"},{\"CellType\":\"Data\",\"Content\":\"Schwimmer\"},{\"CellType\":\"Data\",\"Content\":\"2\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Ernest\"},{\"CellType\":\"Data\",\"Content\":\"Laters\"},{\"CellType\":\"Data\",\"Content\":\"4\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"James\"},{\"CellType\":\"Data\",\"Content\":\"Midsommer\"},{\"CellType\":\"Data\",\"Content\":\"3\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"firstname\"},{\"CellType\":\"Header\",\"Content\":\"lastname\"},{\"CellType\":\"Header\",\"Content\":\"finish\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Moe\"},{\"CellType\":\"Data\",\"Content\":\"Slow\"},{\"CellType\":\"Data\",\"Content\":\"5\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"Ernest\"},{\"CellType\":\"Data\",\"Content\":\"Laters\"},{\"CellType\":\"Data\",\"Content\":\"4\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Find items for sale",
+            "id": 112845,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "You work in an online shop, and need to filter items for sale from the shop's database. Find all the clothes that were not made in 2020 or 2022.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM clothes\nWHERE",
+                  "solvedContent": "SELECT *\nFROM clothes\nWHERE year NOT IN (2020, 2022);"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"clothes\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"year\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"T-shirt\"},{\"CellType\":\"Data\",\"Content\":\"2022\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Blue Jeans\"},{\"CellType\":\"Data\",\"Content\":\"2021\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Socks\"},{\"CellType\":\"Data\",\"Content\":\"2020\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Scarf\"},{\"CellType\":\"Data\",\"Content\":\"2019\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Jacket\"},{\"CellType\":\"Data\",\"Content\":\"2018\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"description\"},{\"CellType\":\"Header\",\"Content\":\"year\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Blue Jeans\"},{\"CellType\":\"Data\",\"Content\":\"2021\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Scarf\"},{\"CellType\":\"Data\",\"Content\":\"2019\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Jacket\"},{\"CellType\":\"Data\",\"Content\":\"2018\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Find cheap tickets",
+            "id": 112846,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "We are trying to find cheap tickets for a long-awaited concert. Our criteria is that we select the seats that are not between rows 5 and 20.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "",
+                  "solvedContent": "SELECT *\nFROM tickets\nWHERE rownum NOT BETWEEN 5 AND 20; "
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"tickets\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"price\"},{\"CellType\":\"Header\",\"Content\":\"rownum\"},{\"CellType\":\"Header\",\"Content\":\"seatnum\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"100\"},{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"20\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"100\"},{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"40\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"40\"},{\"CellType\":\"Data\",\"Content\":\"8\"},{\"CellType\":\"Data\",\"Content\":\"340\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"50\"},{\"CellType\":\"Data\",\"Content\":\"9\"},{\"CellType\":\"Data\",\"Content\":\"400\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"100\"},{\"CellType\":\"Data\",\"Content\":\"11\"},{\"CellType\":\"Data\",\"Content\":\"500\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"price\"},{\"CellType\":\"Header\",\"Content\":\"rownum\"},{\"CellType\":\"Header\",\"Content\":\"seatnum\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"100\"},{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"20\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"100\"},{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"40\"}]}]}]}"
+            }
+          },
+          {
+            "title": "Choose pet names",
+            "id": 112847,
+            "contentType": "executableFiles",
+            "images": [],
+            "executableContent": {
+              "instructions": "We are running a pet-themed website and our user is trying to find a name for their pet dog. There are many conditions to find that perfect name, and our user has picked the option that the pet's name should not have the letter z or x in it. Find the names that satisfy these criteria using the `NOT` operator.",
+              "preselectedFileIndex": 0,
+              "hasVisualOutput": false,
+              "files": [
+                {
+                  "name": "script.sql",
+                  "codeLanguage": "sql",
+                  "content": "SELECT *\nFROM \nWHERE name \nAND ",
+                  "solvedContent": "SELECT *\nFROM petnames\nWHERE name NOT LIKE '%z%'\nAND name NOT LIKE '%x%';"
+                }
+              ],
+              "hints": [],
+              "sourceDatabaseTables": "{\"Tables\":[{\"Name\":\"petnames\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"popularity\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Fido\"},{\"CellType\":\"Data\",\"Content\":\"50\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"2\"},{\"CellType\":\"Data\",\"Content\":\"Rex\"},{\"CellType\":\"Data\",\"Content\":\"60\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"3\"},{\"CellType\":\"Data\",\"Content\":\"Zizou\"},{\"CellType\":\"Data\",\"Content\":\"30\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Apollo\"},{\"CellType\":\"Data\",\"Content\":\"70\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"5\"},{\"CellType\":\"Data\",\"Content\":\"Baxter\"},{\"CellType\":\"Data\",\"Content\":\"65\"}]}]}]}",
+              "solutionDatabaseTables": "{\"Tables\":[{\"Name\":\"Result\",\"Rows\":[{\"Cells\":[{\"CellType\":\"Header\",\"Content\":\"id\"},{\"CellType\":\"Header\",\"Content\":\"name\"},{\"CellType\":\"Header\",\"Content\":\"popularity\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"1\"},{\"CellType\":\"Data\",\"Content\":\"Fido\"},{\"CellType\":\"Data\",\"Content\":\"50\"}]},{\"Cells\":[{\"CellType\":\"Data\",\"Content\":\"4\"},{\"CellType\":\"Data\",\"Content\":\"Apollo\"},{\"CellType\":\"Data\",\"Content\":\"70\"}]}]}]}"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

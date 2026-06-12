@@ -1,0 +1,202 @@
+{
+  "tutorial": {
+    "id": 904,
+    "version": 155,
+    "type": "course",
+    "isNew": false,
+    "codeLanguage": "html",
+    "title": "Discovering HTML and Tags",
+    "descriptionContent": "Learn what HTML is and its importance in coding for the web.",
+    "shortDescriptionContent": "",
+    "showInTrack": true,
+    "iconBanner": "tutorial-904-icon-banner.svg",
+    "chapters": [
+      {
+        "id": 8608,
+        "title": "HTML Tags",
+        "type": "practiceLevel1",
+        "lessons": [
+          {
+            "title": "Intro",
+            "id": 76804,
+            "contentType": "interactive",
+            "images": [
+              {
+                "id": "3715016a-67b7-42d1-9961-ab2e37adba3d"
+              }
+            ],
+            "interactiveContent": "<!DOCTYPE html ><html><body><img src=\"3715016a-67b7-42d1-9961-ab2e37adba3d\" visible-if=\"always\" /><p>Welcome! You're about to learn technologies like HTML, CSS, JavaScript, React, and everything else we'll need to build for the web.</p><p>Before you realize it, we'll be creating real-life projects. Let's start with <strong>HTML</strong>.</p></body></html>"
+          },
+          {
+            "title": "HTML",
+            "id": 75802,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Hypertext Markup Language, or <strong>HTML</strong>, is the computer language that structures the web pages on the internet.</p><p>On top of HTML, you can build stunning web pages with buttons, images, and lots more.<br /></p><webview version=\"2\" visible-if=\"always\" content=\"&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    font-family: sans-serif;&#xA;    color: #2C3E50;&#xA;    background-color: #9aa4d2;&#xA;    margin-top: 5%;&#xA;    min-height: 300px;&#xA;   }&#xA;   &#xA;   button[disabled] {&#xA;    opacity: 0.5;&#xA;    cursor: default;&#xA;   }&#xA;   &#xA;   h2,&#xA;   h1,&#xA;   #result {&#xA;    text-align: center;&#xA;    margin: 5px;&#xA;   }&#xA;   &#xA;   #letterButtons {&#xA;    display: flex;&#xA;    flex-direction: row;&#xA;    flex-wrap: wrap;&#xA;    width: 100%;&#xA;    padding: 0;&#xA;    justify-content: center;&#xA;   }&#xA;   &#xA;   button {&#xA;    width: 40px;&#xA;    height: 40px;&#xA;    background-color: #34495E;&#xA;    color: #FFF;&#xA;    font-size: 14px;&#xA;    border: none;&#xA;    border-radius: 5px;&#xA;    cursor: pointer;&#xA;    margin: 7px;&#xA;    text-align: center;&#xA;   }&#xA;   &#xA;   #result {&#xA;    width: 80%;&#xA;    height: 20px;&#xA;    padding: 10px;&#xA;    font-size: 1.3em;&#xA;    margin: 0px auto;&#xA;    border-radius: 5px;&#xA;    color: white;&#xA;    font-weight: bold;&#xA;   }&#xA;   &#xA;   img {&#xA;    width: 80%;&#xA;    max-width:150px;&#xA;    height: auto;&#xA;    border-radius: 5px;&#xA;    margin: 10px auto;&#xA;    text-align: center;&#xA;    display: none;&#xA;    justify-content: center;&#xA;    border: white 2px solid;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h1 id=&quot;result&quot;&gt;Guess the letter&lt;/h1&gt;&#xA;  &lt;h2&gt;_ O G&lt;/h2&gt;&#xA;  &lt;img&gt;&#xA;  &lt;div id=&quot;letterButtons&quot;&gt;&#xA;   &lt;button&gt;Q&lt;/button&gt;&#xA;   &lt;button&gt;R&lt;/button&gt;&#xA;   &lt;button&gt;D&lt;/button&gt;&#xA;  &lt;/div&gt;&#xA;  &lt;script&gt;&#xA;   let letterButtons = document.querySelectorAll(&#xA;    '#letterButtons button');&#xA;   let result = document.getElementById('result');&#xA;   let image = document.getElementsByTagName(&quot;img&quot;)[0];&#xA;   let correctLetter = 'D';&#xA;   let word = document.querySelector('h2');&#xA;   letterButtons.forEach(button =&gt; {&#xA;    button.addEventListener('click', function() {&#xA;     let letter = this.textContent;&#xA;     if (letter !== correctLetter) {&#xA;      button.disabled = true;&#xA;     }&#xA;     if (letter === correctLetter) {&#xA;      result.innerHTML = 'Correct!';&#xA;      result.style.color = &quot;#046865&quot;;&#xA;      image.style.display = &quot;flex&quot;;&#xA;      image.src = 'https://mimo.app/i/dog_yawn.png';&#xA;      word.textContent = 'D O G';&#xA;      letterButtons.forEach(button =&gt; {&#xA;       button.disabled = true;&#xA;      });&#xA;     } else {&#xA;      result.innerHTML = 'Try again';&#xA;      result.style.color = &quot;#D1345B&quot;;&#xA;     }&#xA;    });&#xA;   });&#xA;  &lt;/script&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /></body></html>"
+          },
+          {
+            "title": "Creating a button",
+            "id": 75817,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>By adding the HTML code <code>&lt;button&gt;Like&lt;/button&gt;</code>, you can create a button with the label \"Like\".</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Like\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"21\" /></options></interaction></interactions></code><p visible-if=\"wrong\">Make sure to pick <code>&lt;button&gt;Like&lt;/button&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Opening and closing tags",
+            "id": 75819,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>The HTML code to create a button uses an opening tag, <code>&lt;button&gt;</code>, and a closing tag, <code>&lt;/button&gt;</code>, in this order.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Like\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"8\" /><option startIndex=\"12\" endIndex=\"21\" /></options></interaction></interactions></code><p visible-if=\"wrong\">Make sure to pick <code>&lt;button&gt;</code>, followed by <code>&lt;/button&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Button label",
+            "id": 75821,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>The text between the opening and closing tags of a button becomes the button's label.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Like\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"8\" endIndex=\"12\" /></options></interaction></interactions></code><p visible-if=\"wrong\">Make sure to pick <code>Like</code>.</p></body></html>"
+          },
+          {
+            "title": "Opening and closing tags MC",
+            "id": 75816,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Time to test what you've learned so far! What type of tag is this? <code>&lt;/button&gt;</code> .</p><selection iscode=\"false\" multiple=\"multiple\"><item value=\"1\" correct=\"true\">A closing tag</item><item value=\"2\" correct=\"false\">An opening tag</item></selection><p visible-if=\"wrong\">A closing tag.</p></body></html>"
+          },
+          {
+            "title": "Pick incorrect tag",
+            "id": 76812,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Which of these tags is spelled out <strong>incorrectly</strong>?</p><selection multiple=\"multiple\"><item value=\"1\" correct=\"false\"><code>&lt;button&gt;</code></item><item value=\"2\" correct=\"false\"><code>&lt;/button&gt;</code></item><item value=\"3\" correct=\"true\"><code>&lt;button\\&gt;</code></item></selection><p visible-if=\"wrong\">Make sure to pick <code>&lt;button\\&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Example",
+            "id": 130087,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Remember the previous example? In the next steps, we'll create the buttons for <strong>Q</strong>, <strong>R</strong>, and <strong>D</strong>. We'll ignore the rest of the code for now.</p><webview version=\"2\" visible-if=\"always\" content=\"&lt;html&gt; &#xA; &lt;head&gt; &#xA;  &lt;style&gt; &#xA;   body { &#xA;    font-family: sans-serif; &#xA;    color: #2C3E50; &#xA;    background-color: #9aa4d2; &#xA;    margin-top: 5%; &#xA;    min-height: 300px; &#xA;   } &#xA;    &#xA;   button[disabled] { &#xA;    opacity: 0.5; &#xA;    cursor: default; &#xA;   } &#xA;    &#xA;   h2, &#xA;   h1, &#xA;   #result { &#xA;    text-align: center; &#xA;    margin: 5px; &#xA;   } &#xA;    &#xA;   #letterButtons { &#xA;    display: flex; &#xA;    flex-direction: row; &#xA;    flex-wrap: wrap; &#xA;    width: 100%; &#xA;    padding: 0; &#xA;    justify-content: center; &#xA;   } &#xA;    &#xA;   button { &#xA;    width: 40px; &#xA;    height: 40px; &#xA;    background-color: #34495E; &#xA;    color: #FFF; &#xA;    font-size: 14px; &#xA;    border: none; &#xA;    border-radius: 5px; &#xA;    cursor: pointer; &#xA;    margin: 7px; &#xA;    text-align: center; &#xA;   } &#xA;    &#xA;   #result { &#xA;    width: 80%; &#xA;    height: 20px; &#xA;    padding: 10px; &#xA;    font-size: 1.3em; &#xA;    margin: 0px auto; &#xA;    border-radius: 5px; &#xA;    color: white; &#xA;    font-weight: bold; &#xA;   } &#xA;    &#xA;   img { &#xA;    width: 80%; &#xA;    max-width:150px; &#xA;    height: auto; &#xA;    border-radius: 5px; &#xA;    margin: 10px auto; &#xA;    text-align: center; &#xA;    display: none; &#xA;    justify-content: center; &#xA;    border: white 2px solid; &#xA;   } &#xA;  &lt;/style&gt; &#xA; &lt;/head&gt; &#xA; &lt;body&gt; &#xA;  &lt;h1 id=&quot;result&quot;&gt;Guess the letter&lt;/h1&gt; &#xA;  &lt;h2&gt;_ O G&lt;/h2&gt; &#xA;  &lt;img&gt; &#xA;  &lt;div id=&quot;letterButtons&quot;&gt; &#xA;   &lt;button&gt;Q&lt;/button&gt; &#xA;   &lt;button&gt;R&lt;/button&gt; &#xA;   &lt;button&gt;D&lt;/button&gt; &#xA;  &lt;/div&gt; &#xA;  &lt;script&gt; &#xA;   let letterButtons = document.querySelectorAll( &#xA;    '#letterButtons button'); &#xA;   let result = document.getElementById('result'); &#xA;   let image = document.getElementsByTagName(&quot;img&quot;)[0]; &#xA;   let correctLetter = 'D'; &#xA;   let word = document.querySelector('h2'); &#xA;   letterButtons.forEach(button =&gt; { &#xA;    button.addEventListener('click', function() { &#xA;     let letter = this.textContent; &#xA;     if (letter !== correctLetter) { &#xA;      button.disabled = true; &#xA;     } &#xA;     if (letter === correctLetter) { &#xA;      result.innerHTML = 'Correct!'; &#xA;      result.style.color = &quot;#046865&quot;; &#xA;      image.style.display = &quot;flex&quot;; &#xA;      image.src = 'https://mimo.app/i/dog_yawn.png'; &#xA;      word.textContent = 'D O G'; &#xA;      letterButtons.forEach(button =&gt; { &#xA;       button.disabled = true; &#xA;      }); &#xA;     } else { &#xA;      result.innerHTML = 'Try again'; &#xA;      result.style.color = &quot;#D1345B&quot;; &#xA;     } &#xA;    }); &#xA;   }); &#xA;  &lt;/script&gt; &#xA; &lt;/body&gt; &#xA;&lt;/html&gt;\" /></body></html>"
+          },
+          {
+            "title": "Code a button",
+            "id": 75824,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Create a button with the label \"Q\".</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Q\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"8\" /><option startIndex=\"8\" endIndex=\"9\" /><option startIndex=\"9\" endIndex=\"18\" /></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    font-family: sans-serif;&#xA;    color: #2C3E50;&#xA;    background-color: #9aa4d2;&#xA;    margin-top: 5%;&#xA;    min-height: 300px;&#xA;   }&#xA;   &#xA;   button[disabled] {&#xA;    opacity: 0.5;&#xA;    cursor: default;&#xA;   }&#xA;   &#xA;   h2,&#xA;   h1,&#xA;   #result {&#xA;    text-align: center;&#xA;    margin: 5px;&#xA;   }&#xA;   &#xA;   #letterButtons {&#xA;    display: flex;&#xA;    flex-direction: row;&#xA;    flex-wrap: wrap;&#xA;    width: 100%;&#xA;    padding: 0;&#xA;    justify-content: center;&#xA;   }&#xA;   &#xA;   button {&#xA;    width: 40px;&#xA;    height: 40px;&#xA;    background-color: #34495E;&#xA;    color: #FFF;&#xA;    font-size: 14px;&#xA;    border: none;&#xA;    border-radius: 5px;&#xA;    cursor: pointer;&#xA;    margin: 7px;&#xA;    text-align: center;&#xA;   }&#xA;   &#xA;   #result {&#xA;    width: 80%;&#xA;    height: 20px;&#xA;    padding: 10px;&#xA;    font-size: 1.3em;&#xA;    margin: 0px auto;&#xA;    border-radius: 5px;&#xA;    color: white;&#xA;    font-weight: bold;&#xA;   }&#xA;   &#xA;   img {&#xA;    width: 80%;&#xA;    max-width:150px;&#xA;    height: auto;&#xA;    border-radius: 5px;&#xA;    margin: 10px auto;&#xA;    text-align: center;&#xA;    display: none;&#xA;    justify-content: center;&#xA;    border: white 2px solid;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h1 id=&quot;result&quot;&gt;Guess the letter&lt;/h1&gt;&#xA;  &lt;h2&gt;_ O G&lt;/h2&gt;&#xA;  &lt;img&gt;&#xA;  &lt;div id=&quot;letterButtons&quot;&gt;&#xA;   &lt;button&gt;Q&lt;/button&gt;&#xA;  &lt;/div&gt;&#xA;  &lt;script&gt;&#xA;   let letterButtons = document.querySelectorAll(&#xA;    '#letterButtons button');&#xA;   let result = document.getElementById('result');&#xA;   let image = document.getElementsByTagName(&quot;img&quot;)[0];&#xA;   let correctLetter = 'D';&#xA;   let word = document.querySelector('h2');&#xA;   letterButtons.forEach(button =&gt; {&#xA;    button.addEventListener('click', function() {&#xA;     let letter = this.textContent;&#xA;     if (letter !== correctLetter) {&#xA;      button.disabled = true;&#xA;     }&#xA;     if (letter === correctLetter) {&#xA;      result.innerHTML = 'Correct!';&#xA;      result.style.color = &quot;#046865&quot;;&#xA;      image.style.display = &quot;flex&quot;;&#xA;      image.src = 'https://mimo.app/i/dog_yawn.png';&#xA;      word.textContent = 'D O G';&#xA;      letterButtons.forEach(button =&gt; {&#xA;       button.disabled = true;&#xA;      });&#xA;     } else {&#xA;      result.innerHTML = 'Try again';&#xA;      result.style.color = &quot;#D1345B&quot;;&#xA;     }&#xA;    });&#xA;   });&#xA;  &lt;/script&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;button&gt;</code>, followed by <code>Q</code>, and finally <code>&lt;/button&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code a button",
+            "id": 75822,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Create a button with the label \"R\".</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Q\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text type=\"break\" /><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"R\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"19\" endIndex=\"20\" /><option startIndex=\"20\" endIndex=\"26\" /><option startIndex=\"26\" endIndex=\"27\" /><option startIndex=\"27\" endIndex=\"28\" /><option startIndex=\"28\" endIndex=\"29\" /><option startIndex=\"29\" endIndex=\"30\" /><option startIndex=\"30\" endIndex=\"36\" /><option startIndex=\"36\" endIndex=\"37\" /></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    font-family: sans-serif;&#xA;    color: #2C3E50;&#xA;    background-color: #9aa4d2;&#xA;    margin-top: 5%;&#xA;    min-height: 300px;&#xA;   }&#xA;   &#xA;   button[disabled] {&#xA;    opacity: 0.5;&#xA;    cursor: default;&#xA;   }&#xA;   &#xA;   h2,&#xA;   h1,&#xA;   #result {&#xA;    text-align: center;&#xA;    margin: 5px;&#xA;   }&#xA;   &#xA;   #letterButtons {&#xA;    display: flex;&#xA;    flex-direction: row;&#xA;    flex-wrap: wrap;&#xA;    width: 100%;&#xA;    padding: 0;&#xA;    justify-content: center;&#xA;   }&#xA;   &#xA;   button {&#xA;    width: 40px;&#xA;    height: 40px;&#xA;    background-color: #34495E;&#xA;    color: #FFF;&#xA;    font-size: 14px;&#xA;    border: none;&#xA;    border-radius: 5px;&#xA;    cursor: pointer;&#xA;    margin: 7px;&#xA;    text-align: center;&#xA;   }&#xA;   &#xA;   #result {&#xA;    width: 80%;&#xA;    height: 20px;&#xA;    padding: 10px;&#xA;    font-size: 1.3em;&#xA;    margin: 0px auto;&#xA;    border-radius: 5px;&#xA;    color: white;&#xA;    font-weight: bold;&#xA;   }&#xA;   &#xA;   img {&#xA;    width: 80%;&#xA;    max-width:150px;&#xA;    height: auto;&#xA;    border-radius: 5px;&#xA;    margin: 10px auto;&#xA;    text-align: center;&#xA;    display: none;&#xA;    justify-content: center;&#xA;    border: white 2px solid;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h1 id=&quot;result&quot;&gt;Guess the letter&lt;/h1&gt;&#xA;  &lt;h2&gt;_ O G&lt;/h2&gt;&#xA;  &lt;img&gt;&#xA;  &lt;div id=&quot;letterButtons&quot;&gt;&#xA;   &lt;button&gt;Q&lt;/button&gt;&#xA;   &lt;button&gt;R&lt;/button&gt;&#xA;  &lt;/div&gt;&#xA;  &lt;script&gt;&#xA;   let letterButtons = document.querySelectorAll(&#xA;    '#letterButtons button');&#xA;   let result = document.getElementById('result');&#xA;   let image = document.getElementsByTagName(&quot;img&quot;)[0];&#xA;   let correctLetter = 'D';&#xA;   let word = document.querySelector('h2');&#xA;   letterButtons.forEach(button =&gt; {&#xA;    button.addEventListener('click', function() {&#xA;     let letter = this.textContent;&#xA;     if (letter !== correctLetter) {&#xA;      button.disabled = true;&#xA;     }&#xA;     if (letter === correctLetter) {&#xA;      result.innerHTML = 'Correct!';&#xA;      result.style.color = &quot;#046865&quot;;&#xA;      image.style.display = &quot;flex&quot;;&#xA;      image.src = 'https://mimo.app/i/dog_yawn.png';&#xA;      word.textContent = 'D O G';&#xA;      letterButtons.forEach(button =&gt; {&#xA;       button.disabled = true;&#xA;      });&#xA;     } else {&#xA;      result.innerHTML = 'Try again';&#xA;      result.style.color = &quot;#D1345B&quot;;&#xA;     }&#xA;    });&#xA;   });&#xA;  &lt;/script&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;</code> followed by <code>button</code> and then <code>&gt;</code>, <code>R</code>, <code>&lt;</code>, <code>/</code>, <code>button</code>, <code>&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code a button",
+            "id": 75825,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Finally, create a button with the label \"D\", making sure you use an opening and a closing tag.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Q\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text type=\"break\" /><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"R\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text type=\"break\" /><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"D\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"38\" endIndex=\"46\" /><option startIndex=\"46\" endIndex=\"47\" /><option startIndex=\"47\" endIndex=\"56\" /><option correct=\"false\"><content><text value=\"&lt;button&gt;\" /></content></option></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    font-family: sans-serif;&#xA;    color: #2C3E50;&#xA;    background-color: #9aa4d2;&#xA;    margin-top: 5%;&#xA;    min-height: 300px;&#xA;   }&#xA;   &#xA;   button[disabled] {&#xA;    opacity: 0.5;&#xA;    cursor: default;&#xA;   }&#xA;   &#xA;   h2,&#xA;   h1,&#xA;   #result {&#xA;    text-align: center;&#xA;    margin: 5px;&#xA;   }&#xA;   &#xA;   #letterButtons {&#xA;    display: flex;&#xA;    flex-direction: row;&#xA;    flex-wrap: wrap;&#xA;    width: 100%;&#xA;    padding: 0;&#xA;    justify-content: center;&#xA;   }&#xA;   &#xA;   button {&#xA;    width: 40px;&#xA;    height: 40px;&#xA;    background-color: #34495E;&#xA;    color: #FFF;&#xA;    font-size: 14px;&#xA;    border: none;&#xA;    border-radius: 5px;&#xA;    cursor: pointer;&#xA;    margin: 7px;&#xA;    text-align: center;&#xA;   }&#xA;   &#xA;   #result {&#xA;    width: 80%;&#xA;    height: 20px;&#xA;    padding: 10px;&#xA;    font-size: 1.3em;&#xA;    margin: 0px auto;&#xA;    border-radius: 5px;&#xA;    color: white;&#xA;    font-weight: bold;&#xA;   }&#xA;   &#xA;   img {&#xA;    width: 80%;&#xA;    max-width:150px;&#xA;    height: auto;&#xA;    border-radius: 5px;&#xA;    margin: 10px auto;&#xA;    text-align: center;&#xA;    display: none;&#xA;    justify-content: center;&#xA;    border: white 2px solid;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h1 id=&quot;result&quot;&gt;Guess the letter&lt;/h1&gt;&#xA;  &lt;h2&gt;_ O G&lt;/h2&gt;&#xA;  &lt;img&gt;&#xA;  &lt;div id=&quot;letterButtons&quot;&gt;&#xA;   &lt;button&gt;Q&lt;/button&gt;&#xA;   &lt;button&gt;R&lt;/button&gt;&#xA;   &lt;button&gt;D&lt;/button&gt;&#xA;  &lt;/div&gt;&#xA;  &lt;script&gt;&#xA;   let letterButtons = document.querySelectorAll(&#xA;    '#letterButtons button');&#xA;   let result = document.getElementById('result');&#xA;   let image = document.getElementsByTagName(&quot;img&quot;)[0];&#xA;   let correctLetter = 'D';&#xA;   let word = document.querySelector('h2');&#xA;   letterButtons.forEach(button =&gt; {&#xA;    button.addEventListener('click', function() {&#xA;     let letter = this.textContent;&#xA;     if (letter !== correctLetter) {&#xA;      button.disabled = true;&#xA;     }&#xA;     if (letter === correctLetter) {&#xA;      result.innerHTML = 'Correct!';&#xA;      result.style.color = &quot;#046865&quot;;&#xA;      image.style.display = &quot;flex&quot;;&#xA;      image.src = 'https://mimo.app/i/dog_yawn.png';&#xA;      word.textContent = 'D O G';&#xA;      letterButtons.forEach(button =&gt; {&#xA;       button.disabled = true;&#xA;      });&#xA;     } else {&#xA;      result.innerHTML = 'Try again';&#xA;      result.style.color = &quot;#D1345B&quot;;&#xA;     }&#xA;    });&#xA;   });&#xA;  &lt;/script&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;button&gt;</code>, followed by <code>D</code>, and finally <code>&lt;/button&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "End",
+            "id": 75823,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Awesome! We've learned how to create the structure of a button.</p><p>Before we add actions to them, move on to the next lesson to learn about an <strong>HTML element</strong> present on every web page out there.</p></body></html>"
+          }
+        ]
+      },
+      {
+        "id": 8716,
+        "title": "Text and Headings",
+        "type": "practiceLevel1",
+        "lessons": [
+          {
+            "title": "p tag",
+            "id": 76817,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>In HTML, the keywords of some tags are obvious, but there are some tags that use a shortened form. For example, we use <code>p</code> for a paragraph.</p><p>Which one of these HTML tags creates a <strong>paragraph</strong>?</p><selection iscode=\"false\" multiple=\"multiple\"><item value=\"1\" correct=\"true\"><code>&lt;p&gt;</code></item><item value=\"2\" correct=\"false\"><code>&lt;button&gt;</code></item></selection><p visible-if=\"wrong\">Make sure to pick <code>&lt;p&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code a button",
+            "id": 76819,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Let's remember how to code a button. Code a button that has the text <code>Post</code>.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Post\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"12\" endIndex=\"21\" /><option startIndex=\"8\" endIndex=\"12\" /><option startIndex=\"0\" endIndex=\"8\" /></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;button&gt;Post&lt;/button&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;button&gt;</code>, followed by <code>Post</code>, and finally <code>&lt;/button&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code a paragraph",
+            "id": 76818,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Coding a paragraph is very similar to coding a button. You need an opening tag, followed by your text, and a closing tag.</p><p>Code a paragraph that displays <code>Mimo is Fun!</code>.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"p\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Mimo is Fun!\" /><text value=\"&lt;/\" /><text value=\"p\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"3\" /><option startIndex=\"3\" endIndex=\"15\" /><option startIndex=\"15\" endIndex=\"19\" /></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;p&gt;Mimo is Fun!&lt;/p&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;p&gt;</code>, followed by <code>Mimo is Fun!</code>, and finally <code>&lt;/p&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code a paragraph 2",
+            "id": 76820,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Code <code>hello</code> in between the opening and closing <code>p</code> tags.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"p\" class=\"name\" /><text value=\"&gt;\" /><text value=\"hello\" /><text value=\"&lt;/\" /><text value=\"p\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"validatedInput\" isDefault=\"true\" startIndex=\"3\" endIndex=\"8\" /></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;p&gt;hello&lt;/p&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to type <code>hello</code>.</p></body></html>"
+          },
+          {
+            "title": "h1 tag",
+            "id": 76821,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>We can create headings in HTML to emphasize certain texts. There are 6 sizes of heading in HTML, from h1 to h6.</p><p>Which one of these HTML tags creates a <strong>heading</strong>?</p><selection iscode=\"false\" multiple=\"multiple\"><item value=\"1\" correct=\"true\"><code>&lt;h1&gt;</code></item><item value=\"2\" correct=\"false\"><code>&lt;button&gt;</code></item><item value=\"3\" correct=\"false\"><code>&lt;p&gt;</code></item><item value=\"4\" correct=\"false\"><code>&lt;video&gt;</code></item></selection><p visible-if=\"wrong\">Make sure to pick <code>&lt;h1&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code an h1 heading",
+            "id": 76822,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Code a heading that displays <code>SnapCat</code>.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"h1\" class=\"name\" /><text value=\"&gt;\" /><text value=\"SnapCat\" /><text value=\"&lt;/\" /><text value=\"h1\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"4\" /><option startIndex=\"4\" endIndex=\"11\" /><option startIndex=\"11\" endIndex=\"16\" /><option correct=\"false\"><content><text value=\"&lt;p&gt;\" /></content></option><option correct=\"false\"><content><text value=\"&lt;/button&gt;\" /></content></option></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h1&gt;SnapCat&lt;/h1&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;h1&gt;</code>, followed by <code>SnapCat</code>, and finally <code>&lt;/h1&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code a button 2 ",
+            "id": 76824,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Add the closing tag.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Accept\" /><text value=\"&lt;/\" /><text value=\"button\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"14\" endIndex=\"23\" /><option correct=\"false\"><content><text value=\"&lt;button&gt;\" /></content></option><option correct=\"false\"><content><text value=\"&lt;/p&gt;\" /></content></option></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;button&gt;Accept&lt;/button&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;/button&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "h6 tag",
+            "id": 76825,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>The heading tag emphasizes texts by making them bigger and bolder. h1 is the biggest and boldest and h6 is the smallest and least bold.</p><p>Which one of these HTML tags creates a <strong>smaller heading</strong> than <code>&lt;h1&gt;</code>?</p><selection iscode=\"false\" multiple=\"multiple\"><item value=\"1\" correct=\"true\"><code>&lt;h6&gt;</code></item><item value=\"2\" correct=\"false\"><code>&lt;button&gt;</code></item><item value=\"3\" correct=\"false\"><code>&lt;video&gt;</code></item><item value=\"4\" correct=\"false\"><code>&lt;p&gt;</code></item></selection><p visible-if=\"wrong\">Make sure to pick <code>&lt;h6&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code an h6 heading",
+            "id": 76827,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Code a heading with opening and closing <code>h6</code> tags.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"h6\" class=\"name\" /><text value=\"&gt;\" /><text value=\"Little Things\" /><text value=\"&lt;/\" /><text value=\"h6\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"4\" /><option startIndex=\"17\" endIndex=\"22\" /><option startIndex=\"4\" endIndex=\"17\" /></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h6&gt;Little Things&lt;/h6&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;h6&gt;</code>, followed by <code>Little Things</code>, and finally <code>&lt;/h6&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code an h1 heading 2",
+            "id": 76828,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Code the opening tag for the biggest heading.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"h1\" class=\"name\" /><text value=\"&gt;\" /><text value=\"My Blog\" /><text value=\"&lt;/\" /><text value=\"h1\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"validatedInput\" isDefault=\"true\" startIndex=\"0\" endIndex=\"4\" /></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h1&gt;My Blog&lt;/h1&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to type <code>&lt;h1&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Code an h2 heading",
+            "id": 76830,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Code the opening tag for the second biggest heading.</p><code version=\"2\" codelang=\"html\" name=\"index.html\" visible-if=\"always\"><content><text value=\"&lt;\" /><text value=\"h2\" class=\"name\" /><text value=\"&gt;\" /><text value=\"My Favorite Things\" /><text value=\"&lt;/\" /><text value=\"h2\" class=\"name\" /><text value=\"&gt;\" /></content><interactions><interaction type=\"fillTheGap\" isDefault=\"true\"><options><option startIndex=\"0\" endIndex=\"1\" /><option startIndex=\"1\" endIndex=\"3\" /><option startIndex=\"3\" endIndex=\"4\" /><option correct=\"false\"><content><text value=\"/\" /></content></option></options></interaction></interactions></code><webview version=\"2\" visible-if=\"correct\" content=\"&lt;!doctype html&gt;&#xA;&lt;html&gt;&#xA; &lt;head&gt;&#xA;  &lt;style&gt;&#xA;   body {&#xA;    padding: 8px;&#xA;   }&#xA;  &lt;/style&gt;&#xA; &lt;/head&gt;&#xA; &lt;body&gt;&#xA;  &lt;h2&gt;My Favorite Things&lt;/h2&gt;&#xA; &lt;/body&gt;&#xA;&lt;/html&gt;\" /><p visible-if=\"wrong\">Make sure to pick <code>&lt;</code>, followed by <code>h2</code>, and finally <code>&gt;</code>.</p></body></html>"
+          },
+          {
+            "title": "Which is the smallest heading",
+            "id": 76831,
+            "contentType": "interactive",
+            "images": [],
+            "interactiveContent": "<!DOCTYPE html ><html><body><p>Which one of these HTML tags creates the smallest heading?</p><selection iscode=\"false\" multiple=\"multiple\"><item value=\"1\" correct=\"true\"><code>&lt;h6&gt;</code></item><item value=\"2\" correct=\"false\"><code>&lt;h3&gt;</code></item><item value=\"3\" correct=\"false\"><code>&lt;h4&gt;</code></item><item value=\"4\" correct=\"false\"><code>&lt;h1&gt;</code></item></selection><p visible-if=\"wrong\">Make sure to pick <code>&lt;h6&gt;</code>.</p></body></html>"
+          }
+        ]
+      }
+    ]
+  }
+}
